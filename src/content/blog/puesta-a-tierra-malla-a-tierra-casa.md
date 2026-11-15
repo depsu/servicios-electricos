@@ -1,7 +1,7 @@
 ---
 title: "Puesta a tierra y malla a tierra en la casa: qué es, qué exige el RIC N°06 de la SEC y cómo saber si la tuya funciona"
-description: "Qué es la puesta a tierra, en qué se diferencia de una malla a tierra, qué pide el RIC N°06 de la SEC, cómo se mide y qué señales indican falla."
-metaTitle: "Puesta a tierra y malla a tierra en casa: qué exige el RIC"
+description: "Para qué sirve la puesta a tierra, qué es una malla a tierra, la diferencia entre tierra de servicio y de protección, qué pide el RIC N°06 y cómo se mide."
+metaTitle: "Puesta a tierra en casa: para qué sirve y cómo saber si funciona"
 image: "../../assets/blog/puesta-a-tierra-malla-a-tierra-casa.png"
 imageAlt: "Técnico midiendo la resistencia de puesta a tierra con un telurómetro en el patio de una casa, con la barra de cobre y su conductor verde y amarillo"
 pubDate: 2026-09-28

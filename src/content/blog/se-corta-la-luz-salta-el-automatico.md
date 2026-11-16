@@ -1,7 +1,7 @@
 ---
 title: "Se corta la luz en la casa: por qué salta el automático o el diferencial y qué revisar antes de llamar a un electricista"
-description: "Se corta la luz en tu casa: cómo saber si es la red o tu instalación, qué indica el automático y el diferencial y cuándo no tocar nada y llamar."
-metaTitle: "Se corta la luz en la casa: por qué salta el automático"
+description: "Saltó el automático o el diferencial: cómo saber si el corte es de la red o de tu casa, cómo dar con el equipo culpable y cuándo dejar de intentar y llamar."
+metaTitle: "Se baja el automático de la luz: qué revisar en 4 pasos"
 image: "../../assets/blog/se-corta-la-luz-salta-el-automatico.png"
 imageAlt: "Tablero eléctrico de una casa con un interruptor automático bajado entre los demás y el diferencial al costado, con una linterna apoyada al lado"
 pubDate: 2026-09-28

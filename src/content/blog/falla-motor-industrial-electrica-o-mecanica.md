@@ -28,7 +28,7 @@ Cambiar el motor por uno más grande "para que aguante" es la reparación más c
 
 **El problema de los repuestos.** En plantas y bodegas del norte de Santiago (Lampa, Quilicura, Colina, Pudahuel) hay muchos equipos antiguos o importados sin repuesto disponible: el fabricante ya no lo hace, o el distribuidor cotiza a meses. Un eje, un buje, un piñón o una placa de desgaste no se compran en la ferretería. Se fabrican.
 
-Ahí entra [una maestranza que fabrica ejes, bujes y engranajes a partir de la pieza gastada](https://integrametal.cl/fabricacion-de-piezas/): se lleva la pieza original, aunque esté desgastada, o el plano, y el taller levanta las medidas y la repone. Integra Metal está en Camino El Noviciado, Lampa, en la misma zona industrial donde hacemos montaje eléctrico, y trabaja para mantención de plantas: repuestos de equipos antiguos, series cortas y piezas desde fundición. Lo mencionamos porque es la pregunta que más recibimos después de un diagnóstico mecánico: "¿y ahora quién me hace la pieza?".
+Para reponer un eje o un buje, se puede llevar al taller el plano o la pieza gastada. En Lampa, [Integra Metal fabrica repuestos a medida](https://integrametal.cl/fabricacion-de-piezas/) en Camino El Noviciado. Al pedir una cotización ayuda mandar una foto de la pieza montada y otra de la pieza suelta.
 
 ## Cómo coordinar las dos partes
 

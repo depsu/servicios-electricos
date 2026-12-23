@@ -31,9 +31,20 @@ Un tablero domiciliario tiene, en general, dos tipos de protección que se parec
 - **El automático** (interruptor termomagnético) protege el cable. Corta cuando pasa más corriente de la que ese circuito aguanta, ya sea por una sobrecarga (muchos equipos encendidos a la vez) o por un cortocircuito (dos conductores que se tocan). Suele haber uno por circuito: iluminación, enchufes, cocina, etc.
 - **El diferencial** protege a las personas. Compara la corriente que sale por un conductor con la que vuelve por el otro, y si falta una parte es porque se está escapando por algún lado: por la carcasa de un artefacto, por la humedad o, en el peor caso, por el cuerpo de alguien. El pliego técnico RIC N°05 de la SEC lo define como el dispositivo que desenergiza el circuito "cuando existe una falla a masa", y reconoce los de sensibilidad de 30 mA o menos como protección complementaria para cuando falla otra medida de protección o hay una imprudencia. Se distingue porque tiene un botón de prueba, normalmente marcado con una T.
 
+En la casa casi nadie les dice así: se habla de «la palanca», «la cuchilla», «el switch» o «el taco» de la luz. Es lo mismo. Lo que importa es si la palanca que se bajó tiene o no el botón de prueba con la T: con botón, es el diferencial; sin botón, es un automático.
+
 Abre la puerta del tablero y mira cuál quedó abajo o en posición intermedia. Esa sola observación ya dice mucho: **un automático abajo apunta a exceso de carga o cortocircuito; un diferencial abajo apunta a una fuga de corriente.**
 
-Si todo está arriba y la casa sigue sin luz, puede haber actuado una protección que no está en el tablero interior, por ejemplo junto al medidor. Esa zona, el medidor y el empalme no se manipulan: ahí corresponde llamar a un electricista o, si el problema es del medidor o de la acometida, a la distribuidora.
+### Si todo está arriba: mira la palanca junto al medidor
+
+Si en el tablero de la casa todo está arriba y sigue sin luz, puede haber actuado una protección que no está adentro. En muchas casas el empalme tiene, junto al medidor, un automático general que corta toda la propiedad, y que suele verse por una ventanilla de la caja.
+
+- Si esa palanca está abajo y se alcanza por la ventanilla **sin abrir la caja ni romper sellos**, se trata igual que cualquier automático: primero baja los automáticos del tablero de la casa, sube la palanca del medidor una sola vez y después sube los de adentro de a uno. Si al subir uno en particular vuelve a caer la del medidor, ese circuito es el que tiene la falla.
+- Si vuelve a bajar enseguida, o para llegar a ella hay que abrir la caja, ahí se termina lo que puedes hacer tú: llama a un electricista.
+
+### Si el medidor está apagado
+
+Un medidor digital con la pantalla apagada, o sin ninguna luz encendida, quiere decir que no le está llegando energía. Ahí el corte viene de la red o del empalme, no de tu casa, y no hay nada que subir: corresponde avisar a la distribuidora, aunque los vecinos tengan luz (puede ser un problema solo de tu acometida). En un medidor antiguo de disco, en cambio, que el disco no gire con todo apagado es normal: solo gira cuando algo está consumiendo.
 
 ## Paso 3: si saltó un automático
 
@@ -56,13 +67,25 @@ El diferencial suele cortar toda la casa o una parte grande, porque protege vari
 
 Si el diferencial salta **sin nada enchufado**, la fuga está en la instalación o en un equipo conectado directo (termo, bomba, portón, horno empotrado). Es muy frecuente después de una lluvia: agua que entra a una caja exterior, a un foco del jardín o a una canalización mal sellada. También en este caso, deja de intentar.
 
+## Por qué la palanca se baja sola, sin que hayas encendido nada
+
+Es la duda más repetida: nadie prendió el horno ni la estufa, y aun así la luz se cortó, a veces de madrugada. Casi siempre hay una explicación entre estas:
+
+- **Un equipo que arranca solo.** El refrigerador, el freezer, el termo eléctrico, la bomba de agua o un calefactor con termostato se encienden por su cuenta. Si uno de ellos tiene una falla, hace saltar la protección justo cuando parte, aunque en la casa nadie haya tocado nada. Por eso conviene anotar a qué hora pasa.
+- **Humedad.** Lluvia, riego o el rocío de la noche que entra a un enchufe exterior, a un foco del jardín o a una caja mal sellada. Suele hacer saltar el diferencial, y se repite cada vez que llueve o hace frío.
+- **Varias fugas chicas que se suman.** Cada artefacto deja escapar un poco de corriente, y varios encendidos al mismo tiempo pueden llegar al límite del diferencial sin que ninguno esté malo del todo. Pasa más en casas con muchos equipos conectados en un mismo circuito.
+- **Una conexión suelta.** Un borne flojo en el propio automático, en un enchufe o en una caja se calienta con el uso y termina haciendo saltar la protección con un consumo normal. Si es eso, a veces se nota tibieza o una marca oscura.
+- **Un automático gastado.** Con los años y después de muchos disparos, un automático puede empezar a cortar antes de tiempo. Eso se comprueba midiendo el consumo real del circuito; no se adivina, y la solución nunca es ponerle uno de más amperes.
+
+Las tres últimas ya no se resuelven desde el tablero: si la palanca se sigue bajando sola después de revisar los equipos que arrancan solos, es momento de que lo vea un electricista.
+
 ## Lo que no hay que hacer nunca
 
 - **Cambiar el automático por uno de más amperes.** El automático está dimensionado para el cable que protege. Si lo agrandas, el cable pasa a ser el elemento más débil y se calienta dentro de la muralla sin que nada lo corte.
 - **Amarrar, encintar o trabar una palanca** para que no baje. Es desactivar la protección a propósito.
 - **Sacar o puentear el diferencial** porque "salta mucho". Salta porque detecta algo; sin él, esa fuga puede terminar pasando por una persona.
 - **Subir y bajar la protección muchas veces seguidas.** Cada reconexión sobre una falla vuelve a someter la instalación al mismo esfuerzo.
-- **Abrir el tablero por dentro** (la tapa que deja ver cables y barras) o meter la mano en el sector del medidor.
+- **Abrir el tablero por dentro** (la tapa que deja ver cables y barras) o meter la mano dentro de la caja del medidor. Subir la palanca por su ventanilla es lo único que se hace ahí.
 
 ## Cuándo llamar a un electricista sin pensarlo dos veces
 

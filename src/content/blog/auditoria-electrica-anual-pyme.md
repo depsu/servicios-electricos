@@ -56,7 +56,7 @@ Ninguno de estos se ve a simple vista, y cualquiera de ellos puede dejar una ope
 | Industria pesada | Cada 6 meses | Mensual |
 | Cabañas turísticas | Cada 12 meses | Cada 6 meses |
 
-Para alojamiento turístico conviene coordinar la auditoría eléctrica con el resto de la mantención del recinto —sanitaria incluida— y hacerlas en la misma ventana de baja ocupación, para interrumpir el servicio una sola vez. [Cabañas Santa Regina](https://www.xn--cabaassantaregina-ixb.cl/blog/como-cuidamos-nuestras-cabanas.html), en Termas de Chillán, explica bien cómo organizan ese tipo de mantenciones en temporada baja.
+Para alojamiento turístico conviene coordinar la auditoría eléctrica con el resto de la mantención del recinto —sanitaria incluida— y hacerlas en la misma ventana de baja ocupación, para interrumpir el servicio una sola vez.
 
 Un caso aparte son las instalaciones con requerimientos acústicos: un estudio de grabación no solo necesita la auditoría estándar, sino además **tierra técnica** para eliminar el ruido eléctrico de las tomas de audio. [Fuego Estudio documentó bien su instalación](https://fuegoestudio.cl/blog/instalacion-electrica-estudio-grabacion-tierra-tecnica) — vale la pena leerlo si tu rubro depende de equipos sensibles.
 

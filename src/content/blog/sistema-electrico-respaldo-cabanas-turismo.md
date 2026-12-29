@@ -30,8 +30,6 @@ Para un complejo de cabañas en zona cordillera, la configuración que mejor res
 - Un sistema solar fotovoltaico pequeño (del orden de 250 W) reservado para iluminación crítica y comunicación.
 - Tablero de transferencia automática (ATS), para que el cambio ocurra en segundos y el huésped apenas note el corte.
 
-Si administras un recinto turístico en cordillera, vale la pena leer cómo lo abordan desde el lado de la operación en [Cabañas Santa Regina](https://www.xn--cabaassantaregina-ixb.cl/blog/como-cuidamos-nuestras-cabanas.html), en Valle Las Trancas.
-
 ## Comparación generador vs solar
 
 ### Generador a combustión
